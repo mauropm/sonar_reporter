@@ -16,9 +16,6 @@ sonar-reporter
 
 # Reports
 reports/
-*.md
-*.html
-*.json
 
 # IDE
 .vscode/
