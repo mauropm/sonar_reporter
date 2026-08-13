@@ -1,0 +1,43 @@
+# Binaries
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+sonar-reporter
+
+# Test coverage
+*.out
+*.coverage
+.coverage
+
+# Reports
+reports/
+*.md
+*.html
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Go
+vendor/
+go.sum
+go.mod.backup
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temporary
+.tmp/
+*.tmp

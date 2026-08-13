@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  sonar-reporter:
+    build: .
+    container_name: sonar-reporter
+    environment:
+      SONAR_URL: http://host.docker.internal:9000
+      SONAR_TOKEN: ${SONAR_TOKEN}
+    volumes:
+      - ./reports:/app/reports
+    stdin_open: true
+    tty: true
+    networks:
+      - sonarqube
+
+networks:
+  sonarqube:
+    driver: bridge
